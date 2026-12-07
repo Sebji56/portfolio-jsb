@@ -145,8 +145,8 @@
     "uses": [
       "ChatGPT et Claude au quotidien, avec des skills et des plugins",
       "Claude Code pour bâtir ce site, du brief à la mise en ligne",
-      "Certification Microsoft PL-900 – Power Platform Fundamentals en cours : Power Apps, Power Automate, Power BI, Copilot Studio",
-      "Inscrit au baccalauréat par cumul en analyse des affaires et technologies de l'information (HEC Montréal et Université de Montréal), début en janvier 2027"
+      "Inscrit au baccalauréat par cumul en analyse des affaires et technologies de l'information (HEC Montréal et Université de Montréal), à temps partiel, début en janvier 2027",
+      "Certification Microsoft PL-900 – Power Platform Fundamentals en cours : Power Apps, Power Automate, Power BI, Copilot Studio"
     ],
     "nextTitle": "Mon objectif après la PL-900",
     "next": "Mettre à profit mon expérience en développement des affaires, en service, en vente et en conseil au sein d’une entreprise qui me permettra de développer mon expertise en technologies émergentes : intelligence artificielle, automatisation et cybersécurité.",
@@ -157,7 +157,7 @@
   "education": {
     "title": "Formation",
     "inProgress": "En cours",
-    "upcoming": "Débute en janvier 2027",
+    "upcoming": "Débute en janvier 2027 · temps partiel",
     "othersTitle": "Autres formations"
   },
   "contact": {
