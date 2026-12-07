@@ -205,3 +205,9 @@ Ce site a été conçu avec Claude Code (Anthropic). Ce journal note, à chaque 
 - **Formation :** nouvelle entrée en tête, statut « upcoming » avec le badge « Débute en janvier 2027 » (EN : « Starting January 2027 ») et la liste des trois certificats. Présenté comme une inscription, jamais comme un diplôme obtenu.
 - **Technologies émergentes :** une ligne « Inscrit au baccalauréat par cumul… début en janvier 2027 » dans « Ce que je fais déjà ».
 - **Tests :** test de contenu mis à jour (bac en tête, PL-900 toujours seule « en cours »).
+
+## 2026-12-07 — Bac par cumul : temps partiel et CV
+
+- **Demande de Seb :** ajouter au portfolio son baccalauréat par cumul en analyse des affaires et technologies de l'information, qui commence cet hiver. La section Formation du site l'affichait déjà (commit du matin).
+- **Précisions de Seb :** temps partiel, début à l'hiver 2027 ; certificats en analyse d'affaires (profil Processus et transformation) et en gestion d'entreprises à HEC Montréal, certificat en informatique appliquée à l'Université de Montréal.
+- **Fait :** « temps partiel » ajouté au statut sur le site (FR et EN) ; bac ajouté en tête de la Formation du CV, qui tient toujours sur une page (marges et espacements légèrement réduits, ligne des langues raccourcie).
