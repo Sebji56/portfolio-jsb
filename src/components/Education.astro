@@ -15,10 +15,15 @@ const others = education.filter((e) => !e.featured);
           <div>
             <h3>{e.title[locale]}</h3>
             <p class="org">{e.org[locale]}{'detail' in e && e.detail ? ` · ${e.detail[locale]}` : ''}</p>
+            {'items' in e && e.items && (
+              <ul class="items">{e.items.map((i) => <li>{i[locale]}</li>)}</ul>
+            )}
           </div>
           {e.status === 'in-progress'
             ? <span class="status">{t(locale, 'education.inProgress')}</span>
-            : <span class="dates">{'dates' in e ? e.dates : ''}</span>}
+            : e.status === 'upcoming'
+              ? <span class="status">{t(locale, 'education.upcoming')}</span>
+              : <span class="dates">{'dates' in e ? e.dates : ''}</span>}
         </li>
       ))}
     </ul>
@@ -35,6 +40,9 @@ const others = education.filter((e) => !e.featured);
   .featured h3 { font-size: clamp(1.25rem, 2vw, 1.625rem); letter-spacing: -0.03em; line-height: 1.15; }
   .org { color: var(--mute); margin-top: 0.4rem; }
   .status { flex: none; font-size: 0.8125rem; font-weight: 700; color: var(--acc); padding: 0.35rem 0.8rem; border-radius: 999px; box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--acc) 50%, transparent); }
+  .items { list-style: none; padding: 0; margin: 0.75rem 0 0; display: grid; gap: 0.3rem; font-size: 0.9375rem; color: var(--mute); }
+  .items li { display: block; padding: 0; border: 0; }
+  .items li::before { content: '— '; color: var(--acc); }
   .dates { flex: none; color: var(--mute); font-variant-numeric: tabular-nums; }
   .others-title { font-size: 0.9375rem; font-weight: 600; color: var(--mute); margin-top: 2.5rem; }
   .others { list-style: none; padding: 0; margin: 0.6rem 0 0; display: grid; gap: 0.35rem; font-size: 0.875rem; color: var(--mute); }

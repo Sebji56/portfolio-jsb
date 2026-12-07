@@ -3,9 +3,10 @@ import assert from 'node:assert/strict';
 import skills from '../../src/content/skills.json' with { type: 'json' };
 import education from '../../src/content/education.json' with { type: 'json' };
 
-test('la PL-900 est la seule formation « en cours » et figure en tête', () => {
-  assert.equal(education[0].id, 'pl900');
-  assert.equal(education[0].status, 'in-progress');
+test('le bac par cumul (à venir) puis la PL-900, seule formation « en cours », figurent en tête', () => {
+  assert.equal(education[0].id, 'bac-cumul');
+  assert.equal(education[0].status, 'upcoming');
+  assert.equal(education[1].id, 'pl900');
   assert.deepEqual(education.filter((e) => e.status === 'in-progress').map((e) => e.id), ['pl900']);
 });
 

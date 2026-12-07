@@ -197,3 +197,11 @@ Ce site a été conçu avec Claude Code (Anthropic). Ce journal note, à chaque 
 - **Source confirmée par Seb :** la photo du kiosque vient de l'entreprise familiale ; elle peut être publiée.
 - **Retour de Seb (cellulaire, captures) :** l'espace avant les titres reste grand sur mobile. `--section-space` devient `clamp(3.5rem, 6vw, 5rem)` : environ 110 px entre deux sections sur mobile (au lieu de 160), 5rem conservé sur ordinateur.
 - **Encore un peu plus serré sur mobile :** `clamp(2.75rem, 6vw, 5rem)`, environ 90 px entre deux sections sur cellulaire.
+
+## 2026-12-07 — Baccalauréat par cumul (début janvier 2027)
+
+- **Demande :** ajouter le baccalauréat par cumul en analyse des affaires et technologies de l'information que Seb commence à l'hiver 2027.
+- **Données fournies par Seb :** Certificat en analyse d'affaires, profil Processus et transformation (HEC Montréal) ; Certificat en gestion d'entreprises (HEC Montréal) ; Certificat en informatique appliquée (Université de Montréal) ; début en janvier 2027. Noms officiels vérifiés sur hec.ca et umontreal.ca.
+- **Formation :** nouvelle entrée en tête, statut « upcoming » avec le badge « Débute en janvier 2027 » (EN : « Starting January 2027 ») et la liste des trois certificats. Présenté comme une inscription, jamais comme un diplôme obtenu.
+- **Technologies émergentes :** une ligne « Inscrit au baccalauréat par cumul… début en janvier 2027 » dans « Ce que je fais déjà ».
+- **Tests :** test de contenu mis à jour (bac en tête, PL-900 toujours seule « en cours »).
